@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <header>
+      <p class="badge">AWS FULL-STACK PROJECT</p>
+      <h1>Cloud Task Manager</h1>
+      <p class="subtitle">My first full-stack application deployed on AWS</p>
+    </header>
+
+    <section class="panel">
+      <form id="taskForm">
+        <label for="taskInput">Add a new task</label>
+
+        <div class="form-row">
+          <input
+            id="taskInput"
+            type="text"
+            placeholder="Example: Learn AWS Lambda"
+            maxlength="120"
+            required
+          >
+
+          <button type="submit">Add Task</button>
+        </div>
+      </form>
+
+      <p id="status" class="status">Ready</p>
+    </section>
+
+    <section class="panel">
+
+      <div class="section-heading">
+        <h2>My Tasks</h2>
+
+        <button
+          id="refreshButton"
+          class="secondary"
+          type="button"
+        >
+          Refresh
+        </button>
+      </div>
+
+      <div id="taskList" class="task-list">
+        <p class="empty">Loading tasks...</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

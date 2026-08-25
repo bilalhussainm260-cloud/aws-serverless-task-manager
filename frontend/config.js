@@ -1,0 +1,1 @@
+window.API_BASE_URL = "https://ffddix5a14.execute-api.us-east-2.amazonaws.com";
